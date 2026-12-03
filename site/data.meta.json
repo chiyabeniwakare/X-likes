@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "kdf": "PBKDF2-SHA256",
+  "iter": 310000,
+  "salt": "yxas94IQWptJUNKZV3ltNg==",
+  "algo": "AES-256-GCM",
+  "tagBits": 128,
+  "ivLen": 12,
+  "enc": "gzip",
+  "files": [
+    {
+      "file": "data.enc",
+      "bytes": 1791270,
+      "iv": "Lkw5JPPuVqiQ8Bn+"
+    }
+  ]
+}

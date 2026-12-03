@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="robots" content="noindex, nofollow">
+  <title>いいねした投稿</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="gate" class="gate">
+    <div class="gate-card">
+      <p class="gate-kicker">X いいね一覧</p>
+      <h1>いいねした投稿</h1>
+      <p class="gate-lead">パスワードを入力すると、暗号化された一覧がこのブラウザだけで復号されます。データはサーバーに送られません。</p>
+      <form id="gate-form" autocomplete="off">
+        <label class="sr-only" for="password">パスワード</label>
+        <input
+          id="password"
+          name="password"
+          type="password"
+          inputmode="text"
+          autocomplete="current-password"
+          placeholder="パスワード"
+          required
+        >
+        <label class="remember">
+          <input type="checkbox" id="remember" name="remember">
+          <span>このブラウザで記憶</span>
+        </label>
+        <button type="submit" id="unlock-btn">開く</button>
+        <p id="gate-error" class="gate-error" hidden role="alert"></p>
+        <p id="gate-status" class="gate-status" hidden></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="app" class="app" hidden>
+    <header class="top">
+      <div class="top-row">
+        <div>
+          <h1>いいねした投稿</h1>
+          <p class="sub" id="summary">復号しました</p>
+        </div>
+        <button type="button" id="lock-btn" class="ghost">ロック</button>
+      </div>
+      <div class="search-wrap">
+        <label class="sr-only" for="search">検索</label>
+        <input id="search" type="search" placeholder="本文・名前・@ユーザー名で検索" enterkeyhint="search" autocomplete="off" spellcheck="false">
+      </div>
+      <div id="genres" class="genres" role="tablist" aria-label="ジャンル"></div>
+    </header>
+    <main>
+      <p id="list-meta" class="list-meta"></p>
+      <div id="list" class="list"></div>
+      <div id="sentinel" class="sentinel" hidden>
+        <button type="button" id="more-btn" class="more">もっと見る</button>
+      </div>
+      <p id="empty" class="empty" hidden>該当する投稿がありません。</p>
+    </main>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Never commit plaintext likes data or secrets
+data/
+*.json.gz
+likes.json
+plaintext/
+.env
+.env.*
+*.pem
+*.key
+# local tooling
+node_modules/
+.DS_Store
